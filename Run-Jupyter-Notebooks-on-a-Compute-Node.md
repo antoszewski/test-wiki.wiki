@@ -5,7 +5,7 @@ Step-by-step guide
 
 1.  Create a sbatch script to run a Jupyter notebook. The `jupyter` command needs the flags `--no-browser --ip=$(hostname -i)` passed to it. For example,
     
-    ```
+```
 #!/bin/bash
  
 #SBATCH --job-name=jupyter
