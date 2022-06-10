@@ -5,33 +5,24 @@ Step-by-step guide
 
 1.  Create a sbatch script to run a Jupyter notebook. The `jupyter` command needs the flags `--no-browser --ip=$(hostname -i)` passed to it. For example,
     
-    [?](#)
-    
-    `#!/bin/bash`
-    
-    `#SBATCH --job-name=jupyter`
-    
-    `#SBATCH --output=jupyter.out`
-    
-    `#SBATCH --error=jupyter.err`
-    
-    `#SBATCH --partition=weare-dinner2`
-    
-    `#SBATCH --account=weare-dinner`
-    
-    `#SBATCH --qos=weare-dinner`
-    
-    `#SBATCH --time=``6``:``00``:``00`
-    
-    `#SBATCH --nodes=``1`
-    
-    `#SBATCH --ntasks=``28`
-    
-    `#SBATCH --mem=57G`
-    
-    `# load Anaconda here`
-    
-    `jupyter notebook --no-browser --ip=$(hostname -i)`
+    ```
+#!/bin/bash
+ 
+#SBATCH --job-name=jupyter
+#SBATCH --output=jupyter.out
+#SBATCH --error=jupyter.err
+#SBATCH --partition=weare-dinner2
+#SBATCH --account=weare-dinner
+#SBATCH --qos=weare-dinner
+#SBATCH --time=6:00:00
+#SBATCH --nodes=1
+#SBATCH --ntasks=28
+#SBATCH --mem=57G
+ 
+# load Anaconda here
+ 
+jupyter notebook --no-browser --ip=$(hostname -i)
+```
     
 2.  Submit the sbatch script. The error file, in the case of the above script `jupyter.err`, will contain something along the lines of
     
