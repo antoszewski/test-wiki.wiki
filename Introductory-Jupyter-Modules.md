@@ -5,15 +5,15 @@ These were originally developed for Advanced Special Topics in Chemical Theory, 
 2D Ising Model / Intro to Umbrella Sampling
 -------------------------------------------
 
-[2DIsing\_Module.ipynb](/download/attachments/254184713/2DIsing_Module.ipynb?version=1&modificationDate=1653679505000&api=v2)
+[2DIsing\_Module.ipynb](https://github.com/antoszewski/test-wiki/blob/main/Intro_Jupyter_Modules/2DIsing_Module.ipynb)
 
-[2DIsing\_Key.ipynb](/download/attachments/254184713/2DIsing_Key.ipynb?version=1&modificationDate=1653679505000&api=v2)
+[2DIsing\_Key.ipynb](https://github.com/antoszewski/test-wiki/blob/main/Intro_Jupyter_Modules/2DIsing_Key.ipynb)
 
 Intro to PyEMMA / Markov State Modeling
 ---------------------------------------
 
-[MSM\_Key.ipynb](/download/attachments/254184713/MSM_Key.ipynb?version=1&modificationDate=1653679521000&api=v2)
+[MSM\_Key.ipynb](https://github.com/antoszewski/test-wiki/blob/main/Intro_Jupyter_Modules/MSM_Key.ipynb)
 
-[MSM\_Module.ipynb](/download/attachments/254184713/MSM_Module.ipynb?version=1&modificationDate=1653679521000&api=v2)
+[MSM\_Module.ipynb](https://github.com/antoszewski/test-wiki/blob/main/Intro_Jupyter_Modules/MSM_Module.ipynb)
 
 The data for MSM notebooks, as well as duplicates of these Jupyter notebooks, are available on Midway3 (_/project/dinner/intro\_modules/_)
