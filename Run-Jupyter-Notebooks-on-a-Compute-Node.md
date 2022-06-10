@@ -25,19 +25,19 @@ jupyter notebook --no-browser --ip=$(hostname -i)
 ```
     
 2.  Submit the sbatch script. The error file, in the case of the above script `jupyter.err`, will contain something along the lines of
-    
-    [?](#)
-    
-    `To access the notebook, open` `this` `file in a browser:`
-    
-    `file:``///home/chatipat/.local/share/jupyter/runtime/nbserver-15916-open.html`
-    
-    `Or copy and paste one of these URLs:`
-    
-    `http:``//10.50.222.219:8888/?token=b3bd170eb05300fa7cb3b4ece15efd2980cf1ec2e3b58802`
-    
-    `or http:``//127.0.0.1:8888/?token=b3bd170eb05300fa7cb3b4ece15efd2980cf1ec2e3b58802`
+   
+```
+To access the notebook, open this file in a browser:
+    file:///home/chatipat/.local/share/jupyter/runtime/nbserver-15916-open.html
+Or copy and paste one of these URLs:
+    http://10.50.222.219:8888/?token=b3bd170eb05300fa7cb3b4ece15efd2980cf1ec2e3b58802
+ or http://127.0.0.1:8888/?token=b3bd170eb05300fa7cb3b4ece15efd2980cf1ec2e3b58802
+```
     
     If you are on the campus internet or are using ThinLinc, you can connect to the Jupyter notebook with the URL that's not 127.0.0.1. In the case above, http://10.50.222.219:8888/?token=b3bd170eb05300fa7cb3b4ece15efd2980cf1ec2e3b58802 will connect you to the Jupyter notebook.  
-    Otherwise, you'll need to make an ssh tunnel into the compute node. For the case above, running on your computer `ssh [username@midway2.rcc.uchicago.edu](mailto:username@midway2.rcc.uchicago.edu) -L 9000:10.50.222.219:8888` (9000 here is an arbitrary number; using anything in the range 8888–9999 should be safe) will allow you to connect to the Jupyter notebook using the URL http://127.0.0.1:9000/?token=b3bd170eb05300fa7cb3b4ece15efd2980cf1ec2e3b58802.
+    Otherwise, you'll need to make an ssh tunnel into the compute node. For the case above, running on your computer `ssh [username@midway2.rcc.uchicago.edu](mailto:username@midway2.rcc.uchicago.edu) -L 9000:10.50.222.219:8888` (9000 here is an arbitrary number; using anything in the range 8888–9999 should be safe) will allow you to connect to the Jupyter notebook using the URL http://127.0.0.1:9000/?token=b3bd170eb05300fa7cb3b4ece15efd2980cf1ec2e3b58802. Adding the `--port` option prevents from the a port-conflict issue. For example:
+
+```
+jupyter notebook --no-browser --ip=$(hostname -i) --port=any_number_between_15000_30000 
+```
     
