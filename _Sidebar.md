@@ -27,7 +27,7 @@
   * Troubleshooting Articles
     * [\[GM4\] Only one job runs at a time](https://github.com/antoszewski/test-wiki/wiki/%5BGM4%5D-Only-one-job-runs-at-a-time)
     * [\[MD/VMD\] "Expected integer but got 08" Error When Running TCL Script](https://github.com/antoszewski/test-wiki/wiki/%5BMD_VMD%5D-%20Expected-integer-but-got-08%20-Error-When-Running-TCL-Script)
-    * [\[Midway\] Modules need to be repeatedly loaded/unloaded before they work on a compute node](https://github.com/antoszewski/test-wiki/wiki/%5BMidway%5D-Modules-need-to-be-repeatedly-loaded_unloaded-before-they-work-on-a-compute-node)
+    * [\[Midway\] Modules need to be repeatedly loaded/unloaded before they work on a compute node](https://github.com/antoszewski/test-wiki/wiki/%5BMidway%5D-Modules-need-to-be-repeatedly-loaded_unloaded-before-they-work-on-a-compute-node.)
     * [\[Midway\] I accidentally deleted a file!](https://github.com/antoszewski/test-wiki/wiki/%5BMidway%5D-I-accidentally-deleted-a-file!)
     * [\[Midway\] Help! I've lost write permissions!](https://github.com/antoszewski/test-wiki/wiki/%5BMidway%5D-Help!-I've-lost-write-permissions!)
     * [\[MD\] Mpiexec error prevents simulations from running](https://github.com/antoszewski/test-wiki/wiki/%5BMD%5D-Mpiexec-error-prevents-simulations-from-running)
