@@ -1,5 +1,5 @@
   * [Home](https://github.com/antoszewski/test-wiki/wiki)
-  * [How-To Pages](https://github.com/antoszewski/test-wiki/wiki/Making-a-Useful-.bashrc-file)
+  * How-To Pages
     * [.bashrc Files](https://github.com/antoszewski/test-wiki/wiki/Making-a-Useful-.bashrc-file)
     * [Run Jupyter Notebooks on a Compute Node](https://github.com/antoszewski/test-wiki/wiki/Run-Jupyter-Notebooks-on-a-Compute-Node)
   * [Python](https://github.com/antoszewski/test-wiki/wiki/Python)
